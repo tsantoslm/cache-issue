@@ -1,0 +1,20 @@
+{
+  "project_name": "Cache Issue",
+  "project_id": "LPLHmAJ5RdkJUBx2BseCEb",
+  "task_count": 2,
+  "exported_at": "2026-06-23T13:11:52Z",
+  "tasks": [
+    {
+      "id": "oSioMvGtIBHBd2GwSJQvqV",
+      "title": "Can you refresh inventory cache daily for customers",
+      "url": "https://manus.im/app/oSioMvGtIBHBd2GwSJQvqV",
+      "status": "stopped"
+    },
+    {
+      "id": "JafqChvGtMROdHo9yeSd2p",
+      "title": "Investigating Cache Issues in Inventory Reports on Connect",
+      "url": "https://manus.im/app/JafqChvGtMROdHo9yeSd2p",
+      "status": "stopped"
+    }
+  ]
+}
